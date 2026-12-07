@@ -12,8 +12,8 @@
   'use strict';
 
   // ===== CẤU HÌNH: điền repo GitHub (đã bật GitHub Pages) chứa file Stockfish lite .js + .wasm =====
-  const GH_USER = 'TENBAN';
-  const GH_REPO = 'TENREPO';
+  const GH_USER = 'HCROBLOX';
+  const GH_REPO = 'Stockfish';
   const GH_DIR  = '';          // thư mục trong repo, '' nếu ở gốc
   const TARGET_DEPTH = 22;     // engine chạy tới độ sâu này, mũi tên cập nhật liên tục trong lúc chạy
   const MIN_ARROW_DEPTH = 8;   // vẽ mũi tên sớm từ độ sâu này để cảm giác nhanh
